@@ -1,0 +1,406 @@
+{
+  "main": {
+    "id": "591ccc531d498c73",
+    "type": "split",
+    "children": [
+      {
+        "id": "80dc4ec4dfb5bf23",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d40db1d330a845e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "код CIE USC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "код CIE USC"
+            }
+          },
+          {
+            "id": "088122b024dbb6c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "сравнение при затемнении и сдвиге синего.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "сравнение при затемнении и сдвиге синего"
+            }
+          },
+          {
+            "id": "c2753b474f22170d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "шаг к нейросети.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "шаг к нейросети"
+            }
+          },
+          {
+            "id": "78ad16d925607730",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "глава 3/3.1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3.1"
+            }
+          },
+          {
+            "id": "9acd657611b97658",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ВАЖНОЕ РАЗЛИЧИЕ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ВАЖНОЕ РАЗЛИЧИЕ"
+            }
+          },
+          {
+            "id": "648b6fe4aac73c53",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ВАЖНОЕ РАЗЛИЧИЕ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ВАЖНОЕ РАЗЛИЧИЕ"
+            }
+          },
+          {
+            "id": "ebafa282bf94c8a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "глава 3/Сравнение.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Сравнение"
+            }
+          },
+          {
+            "id": "9172e9eccfcb459b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ВАЖНОЕ РАЗЛИЧИЕ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ВАЖНОЕ РАЗЛИЧИЕ"
+            }
+          },
+          {
+            "id": "0a56313ef6c4375b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deep-research-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deep-research-report"
+            }
+          },
+          {
+            "id": "e6f8a922fdb918d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deep-research-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deep-research-report"
+            }
+          },
+          {
+            "id": "2baf5b76eb1c1ebc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deep-research-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deep-research-report"
+            }
+          },
+          {
+            "id": "cb34964dde534377",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deep-research-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deep-research-report"
+            }
+          },
+          {
+            "id": "95adf1bcd24b4c6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deep-research-report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "deep-research-report"
+            }
+          },
+          {
+            "id": "38ee057e86ee519d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "аппроксиматор/скорость.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "скорость"
+            }
+          },
+          {
+            "id": "48968de93c98989f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4 глава/апроксиматор минимум.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "апроксиматор минимум"
+            }
+          }
+        ],
+        "currentTab": 14
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "027396e162021308",
+    "type": "split",
+    "children": [
+      {
+        "id": "104125af7dba4276",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c752971d7aead78",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "964a6febc544489e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "59dfbb49dac3831d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "24dc2a9520359948",
+    "type": "split",
+    "children": [
+      {
+        "id": "d7d2ef3db0d5c95d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d77484f6be1d820c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "глава 3/3.2Перцептуальный loss на основе CAM16 UCS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 3.2Перцептуальный loss на основе CAM16 UCS"
+            }
+          },
+          {
+            "id": "77066a6a7c38d629",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "глава 3/3.2Перцептуальный loss на основе CAM16 UCS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 3.2Перцептуальный loss на основе CAM16 UCS"
+            }
+          },
+          {
+            "id": "7fd57241b6b007fc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "359fcc0c91dcbe5b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "8e3af13ba844b396",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "глава 3/3.2Перцептуальный loss на основе CAM16 UCS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура 3.2Перцептуальный loss на основе CAM16 UCS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "48968de93c98989f",
+  "lastOpenFiles": [
+    "4 глава/автоэнкодер.md",
+    "ВАЖНОЕ РАЗЛИЧИЕ.md",
+    "347193015661635.webp",
+    "сравнение при затемнении и сдвиге синего.md",
+    "Почему кам16 не любят в нейронке.md",
+    "аппроксиматор/точность апроксиматора.md",
+    "аппроксиматор",
+    "аппроксиматор/скорость.md",
+    "deep-research-report.md",
+    "шаг к нейросети.md",
+    "глава 3/срнавнение loss.md",
+    "глава 3/Сравнение.md",
+    "глава 3/3.1.md",
+    "глава 3/3.2Перцептуальный loss на основе CAM16 UCS.md",
+    "описание кодов.md",
+    "4 глава/апроксиматор минимум.md",
+    "4 глава",
+    "глава 3",
+    "код CIE USC.md",
+    "Добро пожаловать.md"
+  ]
+}
